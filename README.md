@@ -1,5 +1,7 @@
 # Reciprocity
 
+Software archive: doi:[10.5281/zenodo.25058505](https://doi.org/10.5281/zenodo.25058505) (all versions; v1.0.0 is doi:[10.5281/zenodo.25058506](https://doi.org/10.5281/zenodo.25058506)).
+
 Lean 4 / Mathlib formalization of quartic reciprocity over the Gaussian integers, with its supplementary laws, and of Gauss's theorem on the sign of the quadratic Gauss sum. The quartic residue symbol `(d/c)₄` is defined directly in `Z[i]`, with values in `Z[i]`. The law comparing a rational prime `q` with a Gaussian prime `π` of degree one is proved by the Gauss sum route of Ireland and Rosen (*A Classical Introduction to Modern Number Theory*, 2nd ed., Springer, 1990, Chapter 9); the supplements and the law between any two primary primes are derived from it. The value of `(a/π)₄`, which [QuarticGauss](https://github.com/jkfarland-bot/QuarticGauss) uses, is among the results.
 
 ## Statements
