@@ -9,7 +9,11 @@
     "Reciprocity.qres_inert",
     "Reciprocity.qres_split",
     "Reciprocity.qres_a",
-    "Reciprocity.qres_a_pinned"
+    "Reciprocity.qres_a_pinned",
+    "Reciprocity.qres_one_add_gi",
+    "Reciprocity.qres_two",
+    "Reciprocity.qres_reciprocity",
+    "Reciprocity.gaussSum_quadraticChar"
   ],
   "definition_names": [],
   "permitted_axioms": [

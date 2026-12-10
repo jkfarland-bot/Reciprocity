@@ -7,3 +7,7 @@ qres_inert: 2220 instances, 0 failures
 qres_split: 16128 instances, 0 failures
 qres_a: 74 instances, 0 failures
 qres_a_pinned: 44 instances, 0 failures
+qres_one_add_gi: 74 instances, 0 failures
+qres_two: 74 instances, 0 failures
+qres_reciprocity: 7832 instances, 0 failures
+gaussSum_quadraticChar: 77 instances, 0 failures

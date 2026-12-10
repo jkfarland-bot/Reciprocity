@@ -169,7 +169,7 @@ theorem eq_or_eq_star {a b c d : ℤ} {p : ℕ} (hab : a ^ 2 + b ^ 2 = p) (hcd :
 
 /-- **The quartic reciprocity law.** For distinct primary primes `π`, `μ` of `ℤ[i]`:
 `(μ/π)₄ = (π/μ)₄ (-1)^(((N π - 1)/4)((N μ - 1)/4))`. -/
-theorem qres_reciprocity {π μ : GaussianInt} (hπ : Prime π) (hμ : Prime μ) (pπ : IsPrimary π)
+theorem qres_reciprocity_main {π μ : GaussianInt} (hπ : Prime π) (hμ : Prime μ) (pπ : IsPrimary π)
     (pμ : IsPrimary μ) (hne : π ≠ μ) :
     qres π μ = qres μ π * (-1) ^ (((π.norm.toNat - 1) / 4) * ((μ.norm.toNat - 1) / 4)) := by
   rcases primary_prime_cases hπ pπ with ⟨p, hp, hp2, hab⟩ | ⟨q, hq, hq3, rfl⟩ <;>

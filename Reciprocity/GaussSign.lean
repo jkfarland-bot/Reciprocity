@@ -147,7 +147,7 @@ theorem aeval_gaussL :
 
 /-- **Gauss's theorem on the sign of the quadratic Gauss sum.** For an odd prime `p`,
 `Σ_t (t/p) e(t/p) = √p` if `p ≡ 1 (mod 4)` and `= i √p` if `p ≡ 3 (mod 4)`. -/
-theorem gaussSum_quadraticChar (hp2 : p ≠ 2) :
+theorem gaussSum_quadraticChar_main (hp2 : p ≠ 2) :
     gaussSum ((quadraticChar (ZMod p)).ringHomComp (Int.castRingHom ℂ)) ZMod.stdAddChar =
       if p % 4 = 1 then ((Real.sqrt p : ℝ) : ℂ) else I * (Real.sqrt p : ℝ) := by
   have hodd : p % 2 = 1 := by have := hp.out.eq_one_or_self_of_dvd 2; have := hp.out.two_le; omega

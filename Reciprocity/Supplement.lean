@@ -116,7 +116,7 @@ theorem chi_a_ipow : ∃ K : ℤ, χ a = ipow K ∧
       chi_primary_a hab hp2 hχ hb (-a) (neg_dvd.mpr dvd_rfl) (by omega), ← ipow_add]
 
 /-- **The supplement for `1 + i`.** For `π = a + bi` primary: `((1+i)/π)₄ = i^((a - b - b² - 1)/4)`. -/
-theorem qres_one_add_gi (hprim : (a + b) % 4 = 1) :
+theorem qres_one_add_gi_chi (hprim : (a + b) % 4 = 1) :
     qres ⟨a, b⟩ (1 + gi) = ipow ((a - b - b ^ 2 - 1) / 4) := by
   have hf := isResidueField_phi hab hp2
   have e1 : qres ⟨a, b⟩ ((a : GaussianInt) * (1 + gi)) = qres ⟨a, b⟩ ((a + b : ℤ) : GaussianInt) := by
@@ -148,14 +148,14 @@ theorem qres_one_add_gi (hprim : (a + b) % 4 = 1) :
     omega
 
 /-- **The supplement for `2`.** For `π = a + bi` primary: `(2/π)₄ = i^(ab/2)`. -/
-theorem qres_two (hprim : (a + b) % 4 = 1) : qres ⟨a, b⟩ 2 = ipow (a * b / 2) := by
+theorem qres_two_chi (hprim : (a + b) % 4 = 1) : qres ⟨a, b⟩ 2 = ipow (a * b / 2) := by
   have hf := isResidueField_phi hab hp2
   have h2 : (2 : GaussianInt) = -1 * gi * (1 + gi) * (1 + gi) := by decide
   have hm1 : qres ⟨a, b⟩ (-1) = ipow (2 * ((p - 1) / 4 : ℕ)) := by
     rw [← neg_one_pow_eq_ipow, ← chi_neg_one hab hp2 hχ]
     have := hχ (-1); push_cast at this; exact this.symm
   rw [h2, hf.qres_mul, hf.qres_mul, hf.qres_mul, hm1, qres_gi_pi hab hp2,
-    qres_one_add_gi hab hp2 hχ hb hprim, ← ipow_natCast, ← ipow_add, ← ipow_add, ← ipow_add]
+    qres_one_add_gi_chi hab hp2 hχ hb hprim, ← ipow_natCast, ← ipow_add, ← ipow_add, ← ipow_add]
   apply ipow_congr
   have hao := a_odd hab hp2 hb
   obtain ⟨w', hw'⟩ := hb

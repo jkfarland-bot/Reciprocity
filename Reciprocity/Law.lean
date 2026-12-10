@@ -284,7 +284,7 @@ theorem qres_law_conj (hpa : (a + b) % 4 = 1) :
   have hs : qres ⟨a, -b⟩ ⟨a, b⟩ = star (qres ⟨a, b⟩ ⟨a, -b⟩) := by
     rw [← qres_star hab hp2]; congr 1; ext <;> simp
   obtain ⟨Ka, hKa, hKa1, hKa3⟩ := chi_a_ipow hab hp2 hχ hb
-  rw [hs, hX, qres_two hab hp2 hχ hb hpa, hKa, ← ipow_add, star_ipow, neg_one_pow_eq_ipow,
+  rw [hs, hX, qres_two_chi hab hp2 hχ hb hpa, hKa, ← ipow_add, star_ipow, neg_one_pow_eq_ipow,
     ← ipow_add]
   apply ipow_congr
   have hQ := Q_cast_eq hab (p_mod_four hab hp2)

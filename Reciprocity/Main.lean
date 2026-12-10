@@ -2,6 +2,8 @@ module
 
 public import Reciprocity.Value
 public import Reciprocity.Laws
+public import Reciprocity.Unified
+public import Reciprocity.GaussSign
 
 @[expose] public section
 
@@ -97,5 +99,36 @@ theorem qres_mul' {p : ℕ} (hp : p.Prime) {a b : ℤ} (hab : a ^ 2 + b ^ 2 = p)
     (d d' : GaussianInt) : qres ⟨a, b⟩ (d * d') = qres ⟨a, b⟩ d * qres ⟨a, b⟩ d' := by
   have : Fact p.Prime := ⟨hp⟩
   exact (isResidueField_phi hab hp2).qres_mul d d'
+
+/-- **The quartic reciprocity law.** For distinct primary primes `π`, `μ` of `ℤ[i]` (`Im` even,
+`Re + Im ≡ 1 (mod 4)`): `(μ/π)₄ = (π/μ)₄ (-1)^(((N π - 1)/4)((N μ - 1)/4))`. -/
+theorem qres_reciprocity' {π μ : GaussianInt} (hπ : Prime π) (hμ : Prime μ) (pπ : IsPrimary π)
+    (pμ : IsPrimary μ) (hne : π ≠ μ) :
+    qres π μ = qres μ π * (-1) ^ (((π.norm.toNat - 1) / 4) * ((μ.norm.toNat - 1) / 4)) :=
+  qres_reciprocity_main hπ hμ pπ pμ hne
+
+/-- **The supplement for `1 + i`.** For `π = a + bi` primary of odd prime norm:
+`((1+i)/π)₄ = i^((a - b - b² - 1)/4)`. -/
+theorem qres_one_add_gi' {p : ℕ} (hp : p.Prime) {a b : ℤ} (hab : a ^ 2 + b ^ 2 = p) (hp2 : p ≠ 2)
+    (hb : 2 ∣ b) (hpa : (a + b) % 4 = 1) :
+    qres ⟨a, b⟩ (1 + gi) = ipow ((a - b - b ^ 2 - 1) / 4) := by
+  have : Fact p.Prime := ⟨hp⟩
+  obtain ⟨χ, hχ⟩ := exists_chi hab hp2
+  exact qres_one_add_gi_chi hab hp2 hχ hb hpa
+
+/-- **The supplement for `2`.** For `π = a + bi` primary of odd prime norm: `(2/π)₄ = i^(ab/2)`. -/
+theorem qres_two' {p : ℕ} (hp : p.Prime) {a b : ℤ} (hab : a ^ 2 + b ^ 2 = p) (hp2 : p ≠ 2)
+    (hb : 2 ∣ b) (hpa : (a + b) % 4 = 1) :
+    qres ⟨a, b⟩ 2 = ipow (a * b / 2) := by
+  have : Fact p.Prime := ⟨hp⟩
+  obtain ⟨χ, hχ⟩ := exists_chi hab hp2
+  exact qres_two_chi hab hp2 hχ hb hpa
+
+/-- **Gauss's theorem on the sign of the quadratic Gauss sum.** For an odd prime `p`:
+`Σ_t (t/p) e(t/p) = √p` if `p ≡ 1 (mod 4)` and `i √p` if `p ≡ 3 (mod 4)`. -/
+theorem gaussSum_quadraticChar' {p : ℕ} [Fact p.Prime] (hp2 : p ≠ 2) :
+    gaussSum ((quadraticChar (ZMod p)).ringHomComp (Int.castRingHom ℂ)) ZMod.stdAddChar =
+      if p % 4 = 1 then ((Real.sqrt p : ℝ) : ℂ) else Complex.I * (Real.sqrt p : ℝ) :=
+  gaussSum_quadraticChar_main hp2
 
 end Reciprocity

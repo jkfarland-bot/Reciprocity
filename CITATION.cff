@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
-title: "Reciprocity: a Lean 4 formalization of rational quartic reciprocity over the Gaussian integers"
+title: "Reciprocity: a Lean 4 formalization of quartic reciprocity over the Gaussian integers and of the sign of the quadratic Gauss sum"
 authors:
   - family-names: Farland
     given-names: Joseph S.
@@ -16,5 +16,6 @@ keywords:
   - quartic residue symbol
   - Gaussian integers
   - Gauss sums
+  - sign of the Gauss sum
   - Jacobi sums
   - formal verification
