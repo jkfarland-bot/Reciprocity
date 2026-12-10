@@ -1,0 +1,9 @@
+primes p = 1 mod 4 with 5 <= p < 400: 37; primes q < 120: 29
+qres_euler: 888 instances, 0 failures
+qres_mul: 2664 instances, 0 failures
+qres_neg_one: 148 instances, 0 failures
+jacobiSum_qchar: 148 instances, 0 failures
+qres_inert: 2220 instances, 0 failures
+qres_split: 16128 instances, 0 failures
+qres_a: 74 instances, 0 failures
+qres_a_pinned: 44 instances, 0 failures

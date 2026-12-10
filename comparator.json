@@ -1,0 +1,21 @@
+{
+  "challenge_module": "Reciprocity.Challenge",
+  "solution_module": "Reciprocity.Solution",
+  "theorem_names": [
+    "Reciprocity.qres_euler",
+    "Reciprocity.qres_mul",
+    "Reciprocity.qres_neg_one",
+    "Reciprocity.jacobiSum_qchar",
+    "Reciprocity.qres_inert",
+    "Reciprocity.qres_split",
+    "Reciprocity.qres_a",
+    "Reciprocity.qres_a_pinned"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}
