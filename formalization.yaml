@@ -83,14 +83,20 @@ fidelity:
     status.axioms lists axioms beyond Lean's standard propext, Quot.sound and Classical.choice, which the proofs
     use; there are none.
 review:
-  status: unchecked
-  reviewers: []
+  status: agent-reviewed
+  reviewers:
+  - Joseph S. Farland
+  - Claude Sonnet (Anthropic), independent instance, 2026-12-10
   notes: 'The definitions in Reciprocity/Challenge.lean are copied verbatim from the development. Comparator checks
     the 12 theorems listed in comparator.json: the statement of each, together with the definitions it uses, must
     agree with the development. A copied definition is thus compared only through the selected theorems whose statements
     use it; comparator.json lists no definition targets. The script numerics/reciprocity_check.py checks the statements
-    on examples in exact arithmetic (see numerics/README.md); it is not part of the formal verification. No independent
-    review of the statements has been made.'
+    on examples in exact arithmetic (see numerics/README.md); it is not part of the formal verification. On 10 December
+    2026 every statement of the Challenge file was reviewed by a separate instance of Claude Sonnet (Anthropic)
+    with no part in writing the development: it instantiated each theorem at concrete values, checked the axioms,
+    reran the comparator and the numerics, and recomputed the laws in an independent script. Its report is review/challenge_review_2026-12-10.md;
+    it found no error in any statement and required no change. The comparator output of that date is review/comparator_2026-12-10.log.
+    This is an AI review: no external human referee has reviewed the formalization.'
 alignment:
   namespace: Reciprocity
   statements:

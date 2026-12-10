@@ -1,0 +1,32 @@
+Current branch: HEAD
+Using cache from origin: (some leanprover-community/mathlib4)
+No files to download
+Already decompressed 9031 file(s)
+Resolving dependencies
+Building Reciprocity.Challenge
+⚠ [9047/9047] Replayed Reciprocity.Challenge
+warning: Reciprocity/Challenge.lean:46:8: declaration uses `sorry`
+warning: Reciprocity/Challenge.lean:51:8: declaration uses `sorry`
+warning: Reciprocity/Challenge.lean:56:8: declaration uses `sorry`
+warning: Reciprocity/Challenge.lean:62:8: declaration uses `sorry`
+warning: Reciprocity/Challenge.lean:70:8: declaration uses `sorry`
+warning: Reciprocity/Challenge.lean:77:8: declaration uses `sorry`
+warning: Reciprocity/Challenge.lean:85:8: declaration uses `sorry`
+warning: Reciprocity/Challenge.lean:91:8: declaration uses `sorry`
+warning: Reciprocity/Challenge.lean:98:8: declaration uses `sorry`
+warning: Reciprocity/Challenge.lean:104:8: declaration uses `sorry`
+warning: Reciprocity/Challenge.lean:111:8: declaration uses `sorry`
+warning: Reciprocity/Challenge.lean:118:8: declaration uses `sorry`
+Build completed successfully (9047 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Reciprocity.qres_euler, Reciprocity.qres_mul, Reciprocity.qres_neg_one, Reciprocity.jacobiSum_qchar, Reciprocity.qres_inert, Reciprocity.qres_split, Reciprocity.qres_a, Reciprocity.qres_a_pinned, Reciprocity.qres_one_add_gi, Reciprocity.qres_two, Reciprocity.qres_reciprocity, Reciprocity.gaussSum_quadraticChar, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Reciprocity.Challenge
+Building Reciprocity.Solution
+Build completed successfully (9066 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Reciprocity.qres_euler, Reciprocity.qres_mul, Reciprocity.qres_neg_one, Reciprocity.jacobiSum_qchar, Reciprocity.qres_inert, Reciprocity.qres_split, Reciprocity.qres_a, Reciprocity.qres_a_pinned, Reciprocity.qres_one_add_gi, Reciprocity.qres_two, Reciprocity.qres_reciprocity, Reciprocity.gaussSum_quadraticChar, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Reciprocity.Solution
+Running con-ron kernel on solution
+con-ron: accepted 39672 declarations (--verified)
+con-ron kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!

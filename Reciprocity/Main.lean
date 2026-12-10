@@ -37,8 +37,8 @@ theorem qres_a_pinned' {p : ℕ} (hp : p.Prime) {a b : ℤ} (hab : a ^ 2 + b ^ 2
   rw [← hχ a]
   exact_mod_cast chi_a_pinned hab hp2 hχ hb hp8 ha3
 
-/-- **The quartic character.** For `p = a² + b²` an odd prime, `n ↦ (n/π)₄` on `ℤ` factors through
-a multiplicative character `χ` of `ZMod p`, and for `b` even its Jacobi sum is `J(χ, χ) = ±π`. -/
+/-- **The quartic character.** For `p = a² + b²` an odd prime with `b` even, `n ↦ (n/π)₄` on `ℤ`
+factors through a multiplicative character `χ` of `ZMod p`, and its Jacobi sum is `J(χ, χ) = ±π`. -/
 theorem jacobiSum_qchar' {p : ℕ} [Fact p.Prime] {a b : ℤ} (hab : a ^ 2 + b ^ 2 = p) (hp2 : p ≠ 2)
     (hb : 2 ∣ b) :
     ∃ χ : MulChar (ZMod p) GaussianInt, (∀ n : ℤ, χ n = qres ⟨a, b⟩ n) ∧

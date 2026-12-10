@@ -12,7 +12,7 @@ For every prime `p ≡ 1 (mod 4)` with `5 ≤ p < 400` (37 primes) and every `π
 
 - `qres_euler` at six sample `d`, and `qres_mul` at eighteen sample pairs;
 - `qres_neg_one`;
-- `jacobiSum_qchar`: the Jacobi sum `Σ_x χ(x) χ(1 - x)` of `χ(n) = (n/π)₄` is `π` or `-π`;
+- `jacobiSum_qchar`: the Jacobi sum `Σ_x χ(x) χ(1 - x)` of `χ(n) = (n/π)₄` is `π` or `-π` (the first conjunct, that `χ` is a character of `ZMod p`, is covered only indirectly, by the `qres_mul` instances);
 - `qres_a` when `a ≡ 3 (mod 4)`, and `qres_a_pinned` when moreover `p ≡ 5 (mod 8)`;
 - for every prime `q < 120`, `q ≠ p`: `qres_inert` (`q ≡ 3 (mod 4)`) and `qres_split` (`q ≡ 1 (mod 4)`, at every `λ = c + di` with `c² + d² = q`);
 - for `π` primary (`a + b ≡ 1 (mod 4)`, two per prime): `qres_one_add_gi` and `qres_two`.

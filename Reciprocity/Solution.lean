@@ -31,8 +31,8 @@ theorem qres_neg_one {p : ℕ} (hp : p.Prime) {a b : ℤ} (hab : a ^ 2 + b ^ 2 =
     qres ⟨a, b⟩ (-1) = (-1) ^ ((p - 1) / 4) := by
   apply qres_neg_one' (p := p) <;> assumption
 
-/-- **The quartic character.** For `p = a² + b²` an odd prime, `n ↦ (n/π)₄` on `ℤ` factors through
-a multiplicative character `χ` of `ZMod p`, and for `b` even its Jacobi sum is `J(χ, χ) = ±π`. -/
+/-- **The quartic character.** For `p = a² + b²` an odd prime with `b` even, `n ↦ (n/π)₄` on `ℤ`
+factors through a multiplicative character `χ` of `ZMod p`, and its Jacobi sum is `J(χ, χ) = ±π`. -/
 theorem jacobiSum_qchar {p : ℕ} [Fact p.Prime] {a b : ℤ} (hab : a ^ 2 + b ^ 2 = p) (hp2 : p ≠ 2)
     (hb : 2 ∣ b) :
     ∃ χ : MulChar (ZMod p) GaussianInt, (∀ n : ℤ, χ n = qres ⟨a, b⟩ n) ∧
