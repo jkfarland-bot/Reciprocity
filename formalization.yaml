@@ -28,6 +28,16 @@ classification:
   - 11L05
   - 68V20
 sources:
+- title: Quartic reciprocity over the Gaussian integers and the sign of the quadratic Gauss sum, formalized in Lean
+  authors:
+  - Joseph S. Farland
+  type: article
+  location: Companion paper, Zenodo (2026), doi:10.5281/zenodo.25059245 (all versions; v1.0 is doi:10.5281/zenodo.25059246).
+  relationship: formalizes
+  note: Section 'The formalization' of the paper lists the Lean name of every formalized statement; the alignment
+    below gives the same correspondence.
+  license: CC-BY-4.0
+  author_endorsement: participated
 - title: A Classical Introduction to Modern Number Theory
   authors:
   - Kenneth Ireland

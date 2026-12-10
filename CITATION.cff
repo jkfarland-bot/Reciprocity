@@ -20,3 +20,14 @@ keywords:
   - sign of the Gauss sum
   - Jacobi sums
   - formal verification
+preferred-citation:
+  type: article
+  title: "Quartic reciprocity over the Gaussian integers and the sign of the quadratic Gauss sum, formalized in Lean"
+  authors:
+    - family-names: Farland
+      given-names: Joseph S.
+      orcid: "https://orcid.org/0009-0007-6809-804X"
+  doi: "10.5281/zenodo.25059245"
+  year: 2026
+  publisher:
+    name: Zenodo
