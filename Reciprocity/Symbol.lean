@@ -201,6 +201,7 @@ theorem IsResidueField.qres_pow_four (hf : IsResidueField c f) {d : GaussianInt}
   obtain ⟨k, hk⟩ := hf.exists_pow hd
   rw [hf.qres_eq_pow hd hk, ← pow_mul, mul_comm, pow_mul, gi_pow_four, one_pow]
 
+set_option linter.unusedTactic false in
 omit [Fintype K] in
 /-- `f` is injective on the powers of `i`. -/
 theorem gi_pow_inj (f : GaussianInt →+* K) (h2 : (2 : K) ≠ 0) {k j : ℕ} (h : f gi ^ k = f gi ^ j) :
