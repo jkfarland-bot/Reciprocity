@@ -14,4 +14,7 @@ public import Reciprocity.Supplement
 public import Reciprocity.LawArith
 public import Reciprocity.Law
 public import Reciprocity.Unified
+public import Reciprocity.GaussKronecker
+public import Reciprocity.GaussProduct
+public import Reciprocity.GaussSign
 public import Reciprocity.Main
